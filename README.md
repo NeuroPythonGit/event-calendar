@@ -27,7 +27,7 @@
 
 1.  Клонируйте репозиторий:
     ```bash
-    git clone <URL_РЕПОЗИТОРИЯ>
+    git clone https://github.com/NeuroPythonGit/event-calendar.git
     ```
 2.  Перейдите в папку проекта:
     ```bash
