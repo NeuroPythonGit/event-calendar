@@ -1,0 +1,5 @@
+{
+  "name": "Event Calendar",
+  "description": "A responsive, theme-aware event calendar application built with React and Tailwind CSS. Users can manage events with different categories, filter them, and switch between day, week, and month views. All data is stored locally in the browser.",
+  "requestFramePermissions": []
+}
